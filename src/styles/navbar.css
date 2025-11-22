@@ -1,0 +1,64 @@
+.navbar {
+  max-width: 1000px;
+  margin: 8px auto;
+  background: var(--navbar-bg);
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+  border: 1px solid rgba(0,0,0,0.04);
+  position: sticky;
+  top: 8px;
+  z-index: 10;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.06);
+}
+
+/* Brand Name */
+.brand {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: 0.2px;
+}
+
+/* Navigation Links */
+.nav-links a {
+  margin-left: 18px;
+  font-size: 15px;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.18s ease, transform 0.12s ease;
+}
+.nav-links a:hover{
+  color: var(--accent);
+  transform: translateY(-1px);
+}
+
+/* User Greeting */
+.navbar p {
+  font-size: 15px;
+  margin-left: 12px;
+  color: var(--muted);
+}
+.theme-toggle {
+  background: transparent;
+  border: 1px solid rgba(0,0,0,0.06);
+  padding: 6px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--muted);
+  transition: background 0.15s ease, transform 0.12s ease;
+}
+.theme-toggle:hover{ background: rgba(0,0,0,0.04); transform: translateY(-1px); }
+
+.btn, .logout-btn{
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.btn:hover, .logout-btn:hover{ filter: brightness(0.95); }
